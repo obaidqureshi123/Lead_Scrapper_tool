@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #f8faf7;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f0fdf4;
+  --border-subtle: #e2ece2;
+  --primary-base: #16a34a;
+  --primary-hover: #65a30d;
+  --primary-soft-bg: #ecfdf3;
+  --primary-text: #166534;
+  --accent-yellow: #f59e0b;
+  --accent-yellow-soft: #fffbeb;
+  --accent-yellow-text: #d97706;
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-on-lime: #0f172a;
+}
+
+@layer base {
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.card-elevated {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 2px 10px rgba(22, 42, 18, 0.04);
+}
