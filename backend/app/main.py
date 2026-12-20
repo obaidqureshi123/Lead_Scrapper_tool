@@ -1,3 +1,4 @@
+import os
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
@@ -34,6 +35,11 @@ app.add_middleware(
         "http://127.0.0.1:5173",
         "http://localhost:4173",
         "http://127.0.0.1:4173",
+        *[
+            o.strip().rstrip("/")
+            for o in os.getenv("FRONTEND_URL", "").split(",")
+            if o.strip()
+        ],
     ],
     allow_credentials=True,
     allow_methods=["*"],
